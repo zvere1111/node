@@ -4,3 +4,6 @@
 /nethermind-data/
 /dependency_updater/dependency_updater
 .DS_Store
+# Local overrides (never commit)
+.env.local
+.env.*.local
